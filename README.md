@@ -14,5 +14,5 @@ This project is developed as part of an Agile pratical assignment to understand 
 - Markdown
 
 ## Branching Strategy
-main.stable code
-feature branches:individual features
+- main.stable code
+- feature branches:individual features
