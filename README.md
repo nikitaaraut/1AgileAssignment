@@ -1,4 +1,4 @@
-# BusPass Management System
+# BusPass Management Software and System
 
 ## Project Description
 This project is developed as part of an Agile pratical assignment to understand team collaboration and version control
